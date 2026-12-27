@@ -4,7 +4,7 @@
 
 Raccolta di party game, giochi di parole e classici da tavolo per Android, in italiano. Si gioca tutti su un telefono solo oppure ognuno con il proprio, collegati alla stessa rete Wi-Fi.
 
-**[Scarica l'ultima versione](https://github.com/zdavi18/dasi-games/releases/latest)** (file `dasi-games-0.N.apk`)
+**[Scarica l'ultima versione](https://github.com/zdavi18/dasi-games/releases/latest)**
 
 - Nessun account, nessuna pubblicità, nessun server esterno: un telefono ospita la partita e gli altri si collegano.
 - Molti giochi si possono seguire anche dal browser di un PC sulla stessa rete.
@@ -15,7 +15,7 @@ Raccolta di party game, giochi di parole e classici da tavolo per Android, in it
 
 - Android 8.0 o successivo. Non esiste una versione per iPhone.
 - Per giocare su più telefoni: stesso Wi-Fi, e stessa versione dell'app su tutti. Le reti ospiti spesso isolano i dispositivi tra loro: in quel caso i telefoni non si trovano.
-- Internet serve solo per gli aggiornamenti e per Spotify in "Ce l'ho sulla lingua".
+- Internet serve solo per gli aggiornamenti, le proposte e Spotify in "Ce l'ho sulla lingua".
 
 ## Installazione
 
@@ -45,13 +45,6 @@ Dalla 0.17 l'app cerca da sola le nuove versioni su questa pagina e le scarica.
 
 **1** = tutti su un telefono, **+** = ognuno con il proprio.
 
-### In evidenza
-| Gioco | In breve | Giocatori | Telefoni |
-|---|---|---|---|
-| Sintonia | Un indizio, due estremi, un bersaglio nascosto | 2-12 | + |
-| Parole in Codice | Due equipaggi, un indizio, tesori da ripescare | 4-12 | 1, + |
-| Ce l'ho sulla lingua | Una canzone a caso, cinque indizi (serve Spotify) | 2-10 | 1, + |
-
 ### Party game
 | Gioco | In breve | Giocatori | Telefoni |
 |---|---|---|---|
@@ -77,6 +70,7 @@ Dalla 0.17 l'app cerca da sola le nuove versioni su questa pagina e le scarica.
 ### Di gruppo
 | Gioco | In breve | Giocatori | Telefoni |
 |---|---|---|---|
+| Sintonia | Un indizio, due estremi, un bersaglio nascosto | 2-12 | + |
 | Podio fra Amici | Dove ti metterà il giudice? | 3-10 | + |
 | Di Male in Peggio | Cinque sventure da mettere in fila | 2-10 | + |
 | Non ho mai | Confessioni a dita alzate | 3 o più | 1 |
@@ -86,6 +80,8 @@ Dalla 0.17 l'app cerca da sola le nuove versioni su questa pagina e le scarica.
 ### Parole, quiz e musica
 | Gioco | In breve | Giocatori | Telefoni |
 |---|---|---|---|
+| Parole in Codice | Due equipaggi, un indizio, tesori da ripescare | 4-12 | 1, + |
+| Ce l'ho sulla lingua | Una canzone a caso, cinque indizi (serve Spotify) | 2-10 | 1, + |
 | Nomi, cose e città | Una lettera, tante categorie | 2-10 | + |
 | Scippo | Rispondi al quiz, o soffia i punti a chi sbaglia | 2-10 | + |
 | Al Volo! | Afferra il telefono e canta la parola | 2-12 | 1 |
@@ -110,16 +106,20 @@ Dalla 0.17 l'app cerca da sola le nuove versioni su questa pagina e le scarica.
 | Spider | Otto scale da completare | 1 | 1 |
 | Maggiore o Minore | Indovina la prossima carta | 1 o più | 1 |
 
+## Proposte e feedback
+
+Per suggerire un gioco o segnalare un problema: tasto **Proposte e feedback** nella schermata principale. Non serve un account. Il messaggio non è pubblico e contiene solo il testo scritto, la versione dell'app e quella di Android.
+
 ## Permessi
 
 | Permesso | A cosa serve |
 |---|---|
-| Rete e Wi-Fi | Partite tra telefoni, pagina per il PC, ricerca degli aggiornamenti |
+| Rete e Wi-Fi | Partite tra telefoni, pagina per il PC, ricerca degli aggiornamenti, invio delle proposte |
 | Installazione di app | Solo per aggiornare questa app |
 | Accesso alle notifiche (facoltativo) | Solo per "Ce l'ho sulla lingua": leggere il brano in riproduzione |
 | Vibrazione | Effetti di gioco, disattivabili dalle Impostazioni |
 
-L'app non raccoglie e non invia dati personali. Per cercare gli aggiornamenti contatta GitHub, che come ogni sito vede l'indirizzo IP.
+L'app non raccoglie dati personali. I messaggi di **Proposte e feedback** partono solo quando si preme Invia e passano da uno script Google. Per cercare gli aggiornamenti contatta GitHub, che come ogni sito vede l'indirizzo IP.
 
 ## Verifica del file
 
